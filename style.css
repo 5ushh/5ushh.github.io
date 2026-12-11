@@ -49,7 +49,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 
 /* =========================================================
-   TICKER
+   TICKER: 4 identical groups, slides exactly half = no seam
    ========================================================= */
 .ticker{
   --c1:#2DD4C8; --c2:#A78BFA; --c3:#F472B6; --c4:#FBBF24; --c5:#60A5FA; --c6:#34D399;
@@ -58,10 +58,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   overflow: hidden;
   white-space: nowrap;
   padding: 10px 0;
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
-          mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
 }
-/* the track holds 2+ identical groups; moving by exactly one group width loops with no seam */
 .ticker__track{
   display: flex;
   width: max-content;
@@ -69,7 +68,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   font-size: 0.7rem;
   font-weight: 500;
   letter-spacing: 0.12em;
-  animation: ticker var(--ticker-speed, 32s) linear infinite;
+  animation: ticker 40s linear infinite;
   will-change: transform;
 }
 .ticker:hover .ticker__track{ animation-play-state: paused; }
@@ -80,7 +79,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   text-shadow: 0 0 14px color-mix(in srgb, var(--c) 45%, transparent);
 }
 .ticker__item::after{
-  content:''; width:5px; height:5px; border-radius:50%;
+  content: ''; width: 5px; height: 5px; border-radius: 50%;
   margin: 0 20px;
   background: var(--c);
   box-shadow: 0 0 8px var(--c);
@@ -91,7 +90,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .ticker__item:nth-child(6n+4){ --c: var(--c4); }
 .ticker__item:nth-child(6n+5){ --c: var(--c5); }
 .ticker__item:nth-child(6n+6){ --c: var(--c6); }
-@keyframes ticker{ from{ transform: translateX(0); } to{ transform: translateX(var(--ticker-shift, -50%)); } }
+@keyframes ticker{
+  from{ transform: translateX(0); }
+  to{ transform: translateX(-50%); }
+}
 
 /* =========================================================
    TOP NAV
