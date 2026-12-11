@@ -11,7 +11,7 @@
   --text-muted: #8A8A83;
   --text-dim:   #4A4A45;
 
-  --accent:     #2DD4C8; /* signal teal — used only as a small live marker */
+  --accent:     #2DD4C8;
 
   --display: 'Space Grotesk', sans-serif;
   --body: 'Inter', sans-serif;
@@ -318,7 +318,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 
 /* =========================================================
-   SKILLS (word cloud, agency client-list style)
+   SKILLS
    ========================================================= */
 .skillcloud{ display:flex; flex-direction: column; gap: 34px; }
 .skillcloud__group{
