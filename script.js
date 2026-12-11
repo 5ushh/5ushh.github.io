@@ -1,32 +1,5 @@
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// Ticker: clone the group until the strip is wider than two screens,
-// then scroll by exactly one group width so the loop has no seam or gap.
-const tickerTrack = document.getElementById('tickerTrack');
-function buildTicker(){
-  const groups = tickerTrack.querySelectorAll('.ticker__group');
-  groups.forEach((g, i) => { if (i > 0) g.remove(); });
-  const first = tickerTrack.querySelector('.ticker__group');
-  const groupWidth = first.getBoundingClientRect().width;
-  if (!groupWidth) return;
-  const copies = Math.max(2, Math.ceil((window.innerWidth * 2) / groupWidth) + 1);
-  for (let i = 1; i < copies; i++){
-    const clone = first.cloneNode(true);
-    clone.setAttribute('aria-hidden', 'true');
-    tickerTrack.appendChild(clone);
-  }
-  tickerTrack.style.setProperty('--ticker-shift', `-${groupWidth}px`);
-  tickerTrack.style.setProperty('--ticker-speed', `${groupWidth / 55}s`); // ~55px per second
-}
-if (tickerTrack){
-  document.fonts && document.fonts.ready ? document.fonts.ready.then(buildTicker) : buildTicker();
-  let resizeTimer;
-  window.addEventListener('resize', () => {
-    clearTimeout(resizeTimer);
-    resizeTimer = setTimeout(buildTicker, 200);
-  });
-}
-
 // Typed roles in the hero
 const typedEl = document.getElementById('typed');
 const phrases = [
