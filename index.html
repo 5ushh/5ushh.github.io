@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sushmitha Vashist · AI-Native Full-Stack Engineer</title>
+<meta name="description" content="Sushmitha Vashist, AI-native full-stack engineer building LLM applications, backend systems and data pipelines. Open to Software Engineer, Full Stack, FDE and AI Engineer roles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TICKER: one group here, script.js clones it for a seamless loop -->
+<div class="ticker" aria-label="Open to Software Engineer, Full Stack, Forward Deployed Engineer and AI Engineer roles. Available now.">
+  <div class="ticker__track" id="tickerTrack">
+    <div class="ticker__group">
+      <span class="ticker__item">OPEN TO WORK</span>
+      <span class="ticker__item">SOFTWARE ENGINEER</span>
+      <span class="ticker__item">FULL STACK</span>
+      <span class="ticker__item">FORWARD DEPLOYED ENGINEER</span>
+      <span class="ticker__item">AI / ML ENGINEER</span>
+      <span class="ticker__item">AVAILABLE NOW</span>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<header class="topnav">
+  <a href="#top" class="topnav__mark">SUSHMITHA VASHIST</a>
+  <button class="topnav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span class="topnav__toggle-text">MENU</span>
+    <span class="topnav__toggle-icon"><span></span><span></span></span>
+  </button>
+</header>
+
+<!-- FULLSCREEN MENU -->
+<nav class="menu" id="menu">
+  <div class="menu__inner">
+    <a href="#work" class="menu__link"><span class="menu__num">1/</span>Work<span class="menu__arrow">→</span></a>
+    <a href="#projects" class="menu__link"><span class="menu__num">2/</span>Projects<span class="menu__arrow">→</span></a>
+    <a href="#skills" class="menu__link"><span class="menu__num">3/</span>Skills<span class="menu__arrow">→</span></a>
+    <a href="#education" class="menu__link"><span class="menu__num">4/</span>Education<span class="menu__arrow">→</span></a>
+    <a href="#achievements" class="menu__link"><span class="menu__num">5/</span>Achievements<span class="menu__arrow">→</span></a>
+    <a href="#contact" class="menu__link"><span class="menu__num">6/</span>Contact<span class="menu__arrow">→</span></a>
+  </div>
+  <div class="menu__footer">
+    <a href="mailto:sushmithavashiw@gmail.com">sushmithavashiw@gmail.com</a>
+    <a href="https://github.com/5ushh" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://linkedin.com/in/sushmitha-vashist-5a4a3022a" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</nav>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <p class="eyebrow reveal"><span class="live-dot"></span>MS Computer Engineering · NYU Tandon · Available now</p>
+    <h1 class="hero__title">
+      <span class="reveal hero__line hero__line--light">Hi, I'm</span>
+      <span class="reveal hero__line hero__line--huge">Sushmitha</span>
+    </h1>
+
+    <p class="hero__typed mono reveal" aria-label="I build AI agents, LLM apps, full-stack products and data pipelines.">
+      <span class="hero__prompt">&gt;</span> i build <span class="typed" id="typed" aria-hidden="true">AI agents &amp; LLM apps</span><span class="caret" aria-hidden="true"></span>
+    </p>
+
+    <p class="hero__sub reveal">AI-native full-stack engineer shipping production systems end to end:
+    React/TypeScript frontends, Python backends, LLM applications and the data pipelines underneath them.</p>
+
+    <div class="hero__bottom reveal">
+      <div class="hero__roles">
+        <span>SWE</span><span>Full Stack</span><span>FDE</span><span>AI Engineer</span>
+      </div>
+      <div class="hero__actions">
+        <a href="#contact" class="btn btn--primary">Say hi</a>
+        <a href="https://github.com/5ushh" target="_blank" rel="noopener" class="btn btn--ghost">GitHub ↗</a>
+      </div>
+    </div>
+
+    <div class="scrollcue" aria-hidden="true"><span></span>Scroll</div>
+  </section>
+
+  <!-- WORK -->
+  <section class="section" id="work">
+    <div class="section__head reveal">
+      <span class="section__num">1/</span>
+      <h2>Work</h2>
+      <span class="section__count mono">04</span>
+    </div>
+
+    <div class="rows">
+      <article class="row reveal">
+        <span class="row__index mono">01</span>
+        <div class="row__main">
+          <h3>Software Developer</h3>
+          <p class="row__org mono">Tiny Archives · New York, NY · Sep 2026 to Present</p>
+        </div>
+        <p class="row__desc">Building full-stack features for ArchiveOS, an archival collection management
+        platform, with scoped ownership of collection inventory, global search, admin dashboards and Stripe
+        integration. Cut React load time 20% with lazy loading and code splitting, and built async Django REST
+        APIs serving 1,000+ concurrent users with S3-backed media, lowering PostgreSQL query latency 15%.</p>
+        <div class="row__tags">
+          <span class="tag">React</span><span class="tag">Next.js</span><span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">AWS S3</span>
+        </div>
+      </article>
+
+      <article class="row reveal">
+        <span class="row__index mono">02</span>
+        <div class="row__main">
+          <h3>AI Trainer, Data Quality &amp; Evaluation</h3>
+          <p class="row__org mono">Micro1 · New York, NY · Sep 2026 to Oct 2026</p>
+        </div>
+        <p class="row__desc">Sanitized 500+ multi-format documents (nested JSON, CSV, Slack exports, Postgres dumps),
+        masking sensitive identifiers to keep LLM fine-tuning data privacy-safe. Reviewed 1,000+ redaction spans on
+        a human-data evaluation platform at a 95%+ approval rate.</p>
+        <div class="row__tags">
+          <span class="tag">AI Training Data</span><span class="tag">PII Redaction</span><span class="tag">LLM Evals</span><span class="tag">JSON</span>
+        </div>
+      </article>
+
+      <article class="row reveal">
+        <span class="row__index mono">03</span>
+        <div class="row__main">
+          <h3>Software Engineer</h3>
+          <p class="row__org mono">BigC Technologies · Bengaluru, India · Jul 2023 to Jun 2024</p>
+        </div>
+        <p class="row__desc">Led development of 5+ Flask microservices across 3 cross-functional teams, cutting
+        deployment failures 40%. Reduced REST API response times 30% with query optimization and connection pooling,
+        and built ETL pipelines transforming 10,000+ daily records, shrinking pipeline errors 25%.</p>
+        <div class="row__tags">
+          <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">Microservices</span><span class="tag">ETL</span>
+        </div>
+      </article>
+
+      <article class="row reveal">
+        <span class="row__index mono">04</span>
+        <div class="row__main">
+          <h3>AI/ML Intern</h3>
+          <p class="row__org mono">BigC Technologies · Bengaluru, India · Mar 2023 to Jun 2023</p>
+        </div>
+        <p class="row__desc">Trained and benchmarked 6+ supervised models (logistic regression, random forest) at 84%
+        accuracy on production-scale data, and automated preprocessing for 10,000+ records per batch, saving 40% of
+        manual cleaning time.</p>
+        <div class="row__tags">
+          <span class="tag">TensorFlow</span><span class="tag">Scikit-learn</span><span class="tag">SQL</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="section__head reveal">
+      <span class="section__num">2/</span>
+      <h2>Projects</h2>
+      <span class="section__count mono">10</span>
+    </div>
+
+    <div class="rows rows--projects">
+
+      <a class="row row--link reveal" href="https://github.com/5ushh/hold" target="_blank" rel="noopener">
+        <span class="row__index mono">01</span>
+        <div class="row__main">
+          <h3>Hold</h3>
+          <p class="row__desc">A climbing partner finder with a built-in AI assistant. Climbers discover
+          partners by grade, gym, schedule and style, and an assistant matchmakes in plain language
+          ("find me a V5 partner for Thursday night"), drafts intro messages, and answers quick
+          climbing questions. Designed and built end to end, with a live demo.</p>
+          <div class="row__tags"><span class="tag">React</span><span class="tag">FastAPI</span><span class="tag">AI/LLM</span><span class="tag">Full Stack</span></div>
+        </div>
+        <span class="row__arrow">↗</span>
+      </a>
+
+      <a class="row row--link reveal" href="https://github.com/5ushh/moth" target="_blank" rel="noopener">
+        <span class="row__index mono">02</span>
+        <div class="row__main">
+          <h3>moth</h3>
+          <p class="row__desc">A private, local-first desktop AI chat app. Press a hotkey from anywhere and get
+          answers streamed token by token from a model running entirely on your machine. Side-by-side model
+          comparison with live tokens/sec and time-to-first-token, hardened with context isolation and a strict
+          CSP, and shipped for Mac, Windows and Linux with auto-updates.</p>
+          <div class="row__tags"><span class="tag">Electron</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Ollama</span><span class="tag">GitHub Actions</span></div>
+        </div>
+        <span class="row__arrow">↗</span>
+      </a>
+
+      <a class="row row--link reveal" href="https://github.com/5ushh/nyc-transit-accessibility-navigator" target="_blank" rel="noopener">
+        <span class="row__index mono">03</span>
+        <div class="row__main">
+          <h3>NYC Transit Accessibility Navigator</h3>
+          <p class="row__desc">Wayfinding tool surfacing ADA accessibility status for all 496 NYC subway
+          stations from MTA's open dataset, ranking the 3 nearest step-free stations within 1.5 miles with a
+          Haversine algorithm.</p>
+          <div class="row__tags"><span class="tag">React</span><span class="tag">FastAPI</span><span class="tag">Python</span></div>
+        </div>
+        <span class="row__arrow">↗</span>
+      </a>
+
+      <a class="row row--link reveal" href="https://github.com/5ushh/automl-dashboard" target="_blank" rel="noopener">
+        <span class="row__index mono">04</span>
+        <div class="row__main">
+          <h3>AutoML Dashboard</h3>
+          <p class="row__desc">Upload a CSV and train 10 ML models at once, with automatic preprocessing and
+          Optuna tuning. Cuts model selection from hours to under 5 minutes, no code required.</p>
+          <div class="row__tags"><span class="tag">Streamlit</span><span class="tag">Scikit-learn</span><span class="tag">Optuna</span><span class="tag">Pandas</span></div>
+        </div>
+        <span class="row__arrow">↗</span>
+      </a>
+
+      <a class="row row--link reveal" href="https://github.com/5ushh/AI-Based-Misinformation-Detection" target="_blank" rel="noopener">
+        <span class="row__index mono">05</span>
+        <div class="row__main">
+          <h3>AI-Based Misinformation Detection</h3>
+          <p class="row__desc">Human-in-the-loop moderation platform combining NLP classification,
+          confidence-based routing, a moderator dashboard, audit logging and bias monitoring.</p>
+          <div class="row__tags"><span class="tag">FastAPI</span><span class="tag">NLP</span><span class="tag">Systems Design</span></div>
+        </div>
+        <span class="row__arrow">↗</span>
+      </a>
+
+      <a class="row row--link reveal" href="https://github.com/5ushh/devmart" target="_blank" rel="noopener">
+        <span class="row__index mono">06</span>
+        <div class="row__main">
+          <h3>DevMart</h3>
+          <p class="row__desc">Full-stack developer tools marketplace where developers browse, submit and
+          discover 50+ tools by category and stack, with a Node.js REST backend and a responsive React frontend.</p>
+          <div class="row__tags"><span class="tag">Node.js</span><span class="tag">React</span><span class="tag">REST APIs</span></div>
+        </div>
+        <span class="row__arrow">↗</span>
+      </a>
+
+      <a class="row row--link reveal" href="https://github.com/5ushh/iot-health-monitor" target="_blank" rel="noopener">
+        <span class="row__index mono">07</span>
+        <div class="row__main">
+          <h3>IoT Health Monitor</h3>
+          <p class="row__desc">Real-time pipeline streaming 2,000+ sensor events per day from ESP32 devices
+          over MQTT into AWS, with sub-200ms intake latency.</p>
+          <div class="row__tags"><span class="tag">ESP32</span><span class="tag">MQTT</span><span class="tag">AWS</span></div>
+        </div>
+        <span class="row__arrow">↗</span>
+      </a>
+
+      <a class="row row--link reveal" href="https://github.com/5ushh/student-stress-predictor" target="_blank" rel="noopener">
+        <span class="row__index mono">08</span>
+        <div class="row__main">
+          <h3>Student Stress Predictor</h3>
+          <p class="row__desc">Classification pipeline predicting student stress from 5,000+ academic records,
+          benchmarking 4 models on F1 and ROC AUC at 84% accuracy.</p>
+          <div class="row__tags"><span class="tag">Scikit-learn</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span></div>
+        </div>
+        <span class="row__arrow">↗</span>
+      </a>
+
+      <a class="row row--link reveal" href="https://github.com/5ushh/bigmart-sales-predictor" target="_blank" rel="noopener">
+        <span class="row__index mono">09</span>
+        <div class="row__main">
+          <h3>BigMart Sales Predictor</h3>
+          <p class="row__desc">End-to-end retail sales forecasting pipeline on 8,000+ records, improving
+          accuracy 18% over baseline through feature engineering and tuning.</p>
+          <div class="row__tags"><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Scikit-learn</span></div>
+        </div>
+        <span class="row__arrow">↗</span>
+      </a>
+
+      <a class="row row--link reveal" href="https://github.com/5ushh/fake-account-detector" target="_blank" rel="noopener">
+        <span class="row__index mono">10</span>
+        <div class="row__main">
+          <h3>Fake Account Detector</h3>
+          <p class="row__desc">NLP-based fraud detection identifying fake social media accounts with 84% recall
+          across 10,000+ profiles, built with faculty as part of a KSCST-funded research initiative.</p>
+          <div class="row__tags"><span class="tag">NLP</span><span class="tag">Python</span><span class="tag">REST APIs</span></div>
+        </div>
+        <span class="row__arrow">↗</span>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="section__head reveal">
+      <span class="section__num">3/</span>
+      <h2>Skills</h2>
+      <span class="section__count mono">11</span>
+    </div>
+
+    <div class="skillcloud">
+      <div class="skillcloud__group reveal">
+        <span class="skillcloud__label mono">Languages</span>
+        <p class="skillcloud__words">Python / TypeScript / JavaScript (ES6+) / SQL / Java / C++ / Rust</p>
+      </div>
+      <div class="skillcloud__group reveal">
+        <span class="skillcloud__label mono">AI &amp; Agents</span>
+        <p class="skillcloud__words">LLM APIs (OpenAI, Anthropic, Ollama) / RAG (Embeddings, Vector Search) / Agent Loops / Tool Calling / MCP / Context Management / LLM Evals / Streaming Responses / Prompt Engineering / LangChain / Hugging Face</p>
+      </div>
+      <div class="skillcloud__group reveal">
+        <span class="skillcloud__label mono">AI-Native Development</span>
+        <p class="skillcloud__words">Claude Code / Cursor / Codex / Parallel Agent Workflows</p>
+      </div>
+      <div class="skillcloud__group reveal">
+        <span class="skillcloud__label mono">Frontend</span>
+        <p class="skillcloud__words">React / Next.js / Redux Toolkit / Zustand / TanStack Query / Electron (IPC, contextBridge, electron-builder, electron-updater) / Tailwind / HTML5 / CSS3 / Vite / Webpack / React Testing Library / WCAG &amp; ADA Accessibility</p>
+      </div>
+      <div class="skillcloud__group reveal">
+        <span class="skillcloud__label mono">Backend &amp; APIs</span>
+        <p class="skillcloud__words">FastAPI / Django / Flask / Node.js (Express, NestJS) / REST / GraphQL / WebSockets / Microservices / Event-Driven Systems (MQTT) / Async Python (asyncio) / Webhooks / OAuth2 / RBAC / Third-Party API Integration</p>
+      </div>
+      <div class="skillcloud__group reveal">
+        <span class="skillcloud__label mono">Data &amp; Document Processing</span>
+        <p class="skillcloud__words">ETL Pipelines / Data Modeling / Schema Design / Pydantic &amp; JSON Schema / OCR (Tesseract, AWS Textract) / PDF Processing (PyMuPDF, pdfplumber, ReportLab) / OpenCV / Pillow / Full-Text Search (PostgreSQL FTS, Elasticsearch)</p>
+      </div>
+      <div class="skillcloud__group reveal">
+        <span class="skillcloud__label mono">Machine Learning</span>
+        <p class="skillcloud__words">PyTorch / TensorFlow / Scikit-learn / Optuna / Pandas / NumPy / NLP / Model Evaluation / Reinforcement Learning (Tasks, Actions, Rewards) / AI Training Data &amp; Annotation</p>
+      </div>
+      <div class="skillcloud__group reveal">
+        <span class="skillcloud__label mono">Databases</span>
+        <p class="skillcloud__words">PostgreSQL / MySQL / MongoDB / Snowflake</p>
+      </div>
+      <div class="skillcloud__group reveal">
+        <span class="skillcloud__label mono">Cloud &amp; DevOps</span>
+        <p class="skillcloud__words">AWS (EC2, S3, RDS, Lambda, CloudFront, Route 53, CloudWatch, IAM) / GCP / Azure / Docker / Kubernetes / GitHub Actions / CI/CD / Linux / Git / Observability</p>
+      </div>
+      <div class="skillcloud__group reveal">
+        <span class="skillcloud__label mono">Forward Deployed</span>
+        <p class="skillcloud__words">Technical Discovery / Requirements Scoping / Stakeholder Communication / Rapid Prototyping / Production Debugging</p>
+      </div>
+      <div class="skillcloud__group reveal">
+        <span class="skillcloud__label mono">Design</span>
+        <p class="skillcloud__words">Figma / UI/UX / Motion Graphics / Adobe After Effects / Illustrator</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <div class="section__head reveal">
+      <span class="section__num">4/</span>
+      <h2>Education</h2>
+      <span class="section__count mono">02</span>
+    </div>
+
+    <div class="rows">
+      <article class="row reveal">
+        <span class="row__index mono">01</span>
+        <div class="row__main">
+          <h3>New York University</h3>
+          <p class="row__org mono">MS, Computer Engineering · NYU Tandon · Sep 2024 to May 2026</p>
+        </div>
+        <p class="row__desc">Coursework spanning systems engineering, machine
+        learning, full stack development, and human centered design.</p>
+      </article>
+      <article class="row reveal">
+        <span class="row__index mono">02</span>
+        <div class="row__main">
+          <h3>Visvesvaraya Technological University</h3>
+          <p class="row__org mono">B.Tech, Information Science Engineering · Jul 2019 to Aug 2023</p>
+        </div>
+        <p class="row__desc">Coursework spanning data structures, algorithms,
+        databases, and software engineering. Worked with faculty on a KSCST-funded
+        research initiative.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="section" id="achievements">
+    <div class="section__head reveal">
+      <span class="section__num">5/</span>
+      <h2>Achievements</h2>
+      <span class="section__count mono">02</span>
+    </div>
+
+    <div class="rows">
+      <article class="row reveal">
+        <span class="row__index mono">01</span>
+        <div class="row__main">
+          <h3>Meta × Qualcomm Hackathon</h3>
+        </div>
+        <p class="row__desc">Built and shipped a project under time pressure
+        alongside engineers from across the industry.</p>
+      </article>
+      <article class="row reveal">
+        <span class="row__index mono">02</span>
+        <div class="row__main">
+          <h3>IBM Cloud · Journey to Cloud: Envisioning Your Solution</h3>
+        </div>
+        <p class="row__desc">IBM Academic Initiative certification, issued 31 Oct
+        2022. <a href="https://www.credly.com/go/5Nbi7nqg" target="_blank" rel="noopener" class="inline-link">Verify on Credly ↗</a></p>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="section__head reveal">
+      <span class="section__num">6/</span>
+      <h2>Contact</h2>
+    </div>
+
+    <h3 class="contact__headline reveal">Got a bug, a role,<br>or a hello?</h3>
+
+    <div class="contact__wrap">
+      <form class="contact__form reveal" id="contactForm">
+        <label>
+          <span>Your email</span>
+          <input type="email" name="email" id="fromEmail" placeholder="you@company.com" required>
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" id="messageBody" rows="4" placeholder="This is the place." required></textarea>
+        </label>
+        <button type="submit" class="btn btn--primary btn--wide">Ship it →</button>
+        <p class="contact__note mono muted">Opens your email client, addressed to me.</p>
+      </form>
+
+      <div class="contact__direct reveal">
+        <a href="mailto:sushmithavashiw@gmail.com" class="contact__big">sushmithavashiw@gmail.com</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p class="mono">© 2026 Sushmitha Vashist</p>
+  <div class="footer__links">
+    <a href="https://github.com/5ushh" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://linkedin.com/in/sushmitha-vashist-5a4a3022a" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="mailto:sushmithavashiw@gmail.com">Email</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
